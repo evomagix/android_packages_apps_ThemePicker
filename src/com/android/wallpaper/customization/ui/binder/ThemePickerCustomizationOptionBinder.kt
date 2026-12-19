@@ -217,12 +217,42 @@ constructor(private val defaultCustomizationOptionsBinder: DefaultCustomizationO
             navigateToLockScreenNotificationsSettingsActivity.invoke()
         }
 
+        val optionCustomLockscreen: View =
+            lockScreenCustomizationOptionEntries
+                .first { it.first == ThemePickerLockCustomizationOption.CUSTOM_LOCKSCREEN }
+                .second
+        optionCustomLockscreen.setOnClickListener {
+            val intent = Intent("org.custom.settings.CUSTOM_ENHANCEMENTS").apply {
+                setPackage("com.android.settings")
+            }
+            try {
+                view.context.startActivity(intent)
+            } catch (e: Exception) {
+                Toast.makeText(view.context, R.string.custom_lockscreen_entry_title, Toast.LENGTH_SHORT).show()
+            }
+        }
+
         val optionMoreLockScreenSettings: View =
             lockScreenCustomizationOptionEntries
                 .first { it.first == ThemePickerLockCustomizationOption.MORE_LOCK_SCREEN_SETTINGS }
                 .second
         optionMoreLockScreenSettings.setOnClickListener {
             navigateToMoreLockScreenSettingsActivity.invoke()
+        }
+
+        val optionMonet: View =
+            homeScreenCustomizationOptionEntries
+                .first { it.first == ThemePickerHomeCustomizationOption.MONET_ENGINE }
+                .second
+        optionMonet.setOnClickListener {
+            val intent = Intent("org.custom.settings.MONET_SETTINGS").apply {
+                setPackage("com.android.settings")
+            }
+            try {
+                view.context.startActivity(intent)
+            } catch (e: Exception) {
+                Toast.makeText(view.context, R.string.custom_monet_entry_title, Toast.LENGTH_SHORT).show()
+            }
         }
 
         val optionFont: View =
@@ -235,10 +265,27 @@ constructor(private val defaultCustomizationOptionsBinder: DefaultCustomizationO
                 "org.lineageos.lineageparts.PartsActivity"
             )
             intent.putExtra(":settings:show_fragment", "org.lineageos.lineageparts.style.FontSettings")
+            intent.putExtra(":settings:show_fragment_title", view.context.getString(R.string.preview_name_font))
             try {
                 view.context.startActivity(intent)
             } catch (e: Exception) {
                 Toast.makeText(view.context, R.string.preview_name_font, Toast.LENGTH_SHORT).show()
+            }
+        }
+
+        val optionLauncher: View =
+            homeScreenCustomizationOptionEntries
+                .first { it.first == ThemePickerHomeCustomizationOption.LAUNCHER_SETTINGS }
+                .second
+        optionLauncher.setOnClickListener {
+            val intent = Intent().setClassName(
+                "com.android.launcher3",
+                "com.android.launcher3.settings.SettingsActivity"
+            )
+            try {
+                view.context.startActivity(intent)
+            } catch (e: Exception) {
+                Toast.makeText(view.context, R.string.custom_launcher_entry_title, Toast.LENGTH_SHORT).show()
             }
         }
 

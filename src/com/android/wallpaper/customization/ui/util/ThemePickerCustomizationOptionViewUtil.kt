@@ -33,9 +33,12 @@ import com.android.wallpaper.customization.ui.util.ThemePickerCustomizationOptio
 import com.android.wallpaper.customization.ui.util.ThemePickerCustomizationOptionUtil.ThemePickerHomeCustomizationOption.COLOR_CONTRAST
 import com.android.wallpaper.customization.ui.util.ThemePickerCustomizationOptionUtil.ThemePickerHomeCustomizationOption.FONT
 import com.android.wallpaper.customization.ui.util.ThemePickerCustomizationOptionUtil.ThemePickerHomeCustomizationOption.GRID
+import com.android.wallpaper.customization.ui.util.ThemePickerCustomizationOptionUtil.ThemePickerHomeCustomizationOption.LAUNCHER_SETTINGS
+import com.android.wallpaper.customization.ui.util.ThemePickerCustomizationOptionUtil.ThemePickerHomeCustomizationOption.MONET_ENGINE
 import com.android.wallpaper.customization.ui.util.ThemePickerCustomizationOptionUtil.ThemePickerHomeCustomizationOption.PACK_THEME
 import com.android.wallpaper.customization.ui.util.ThemePickerCustomizationOptionUtil.ThemePickerHomeCustomizationOption.SCREEN_SAVER
 import com.android.wallpaper.customization.ui.util.ThemePickerCustomizationOptionUtil.ThemePickerLockCustomizationOption.CLOCK
+import com.android.wallpaper.customization.ui.util.ThemePickerCustomizationOptionUtil.ThemePickerLockCustomizationOption.CUSTOM_LOCKSCREEN
 import com.android.wallpaper.customization.ui.util.ThemePickerCustomizationOptionUtil.ThemePickerLockCustomizationOption.LOCK_SCREEN_NOTIFICATIONS
 import com.android.wallpaper.customization.ui.util.ThemePickerCustomizationOptionUtil.ThemePickerLockCustomizationOption.MORE_LOCK_SCREEN_SETTINGS
 import com.android.wallpaper.customization.ui.util.ThemePickerCustomizationOptionUtil.ThemePickerLockCustomizationOption.SHORTCUTS
@@ -125,6 +128,14 @@ constructor(
                             )
                     )
                     add(
+                        CUSTOM_LOCKSCREEN to
+                            layoutInflater.inflate(
+                                R.layout.customization_option_entry_custom_lockscreen,
+                                optionContainer,
+                                false,
+                            )
+                    )
+                    add(
                         MORE_LOCK_SCREEN_SETTINGS to
                             layoutInflater.inflate(
                                 R.layout.customization_option_entry_more_lock_settings,
@@ -167,6 +178,14 @@ constructor(
                         )
                     }
                     add(
+                        MONET_ENGINE to
+                            layoutInflater.inflate(
+                                R.layout.customization_option_entry_monet,
+                                optionContainer,
+                                false,
+                            )
+                    )
+                    add(
                         FONT to
                             layoutInflater.inflate(
                                 R.layout.customization_option_entry_font,
@@ -204,6 +223,14 @@ constructor(
                                 )
                         )
                     }
+                    add(
+                        LAUNCHER_SETTINGS to
+                            layoutInflater.inflate(
+                                R.layout.customization_option_entry_launcher,
+                                optionContainer,
+                                false,
+                            )
+                    )
                 }
         }
     }

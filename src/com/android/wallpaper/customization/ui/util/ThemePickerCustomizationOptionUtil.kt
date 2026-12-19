@@ -35,6 +35,7 @@ constructor(private val defaultCustomizationOptionUtil: DefaultCustomizationOpti
         CLOCK,
         SHORTCUTS,
         LOCK_SCREEN_NOTIFICATIONS,
+        CUSTOM_LOCKSCREEN,
         MORE_LOCK_SCREEN_SETTINGS,
     }
 
@@ -42,9 +43,11 @@ constructor(private val defaultCustomizationOptionUtil: DefaultCustomizationOpti
         SCREEN_SAVER,
         PACK_THEME,
         COLORS,
+        MONET_ENGINE,
         COLOR_CONTRAST,
         APP_ICONS,
         GRID,
+        LAUNCHER_SETTINGS,
         FONT,
     }
 

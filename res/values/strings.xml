@@ -744,4 +744,15 @@
     -->
     <string name="disabled_slider_state_description_template">disabled, %1$d, range from %2$d to %3$d</string>
 
+    <!-- CustomOS additions -->
+    <string name="clock_color_cyan">Cyan</string>
+    <string name="clock_color_coral">Coral</string>
+    <string name="clock_color_amber">Amber</string>
+    <string name="custom_monet_entry_title">Monet engine &amp; AMOLED</string>
+    <string name="custom_monet_entry_summary">Custom accent color, chroma and pure AMOLED black</string>
+    <string name="custom_launcher_entry_title">Launcher settings</string>
+    <string name="custom_launcher_entry_summary">Icon packs, drawer blur, gestures and icon size</string>
+    <string name="custom_lockscreen_entry_title">CustomOS lock screen</string>
+    <string name="custom_lockscreen_entry_summary">Glance stack, status capsules, fingerprint, weather &amp; AOD</string>
+
 </resources>

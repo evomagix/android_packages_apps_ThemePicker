@@ -190,4 +190,15 @@
     <string name="clock_face_width" msgid="5818129719338363570">"Anchura de la pantalla del reloj"</string>
     <string name="enabled_slider_state_description_template" msgid="110185389957126478">"%1$d, intervalo de %2$d a %3$d"</string>
     <string name="disabled_slider_state_description_template" msgid="660230299054431711">"%1$d inhabilitado, intervalo de %2$d a %3$d"</string>
+
+    <!-- CustomOS additions -->
+    <string name="clock_color_cyan">"Cian"</string>
+    <string name="clock_color_coral">"Coral"</string>
+    <string name="clock_color_amber">"Ámbar"</string>
+    <string name="custom_monet_entry_title">"Motor Monet y AMOLED"</string>
+    <string name="custom_monet_entry_summary">"Color de acento, croma y negro puro AMOLED"</string>
+    <string name="custom_launcher_entry_title">"Ajustes del launcher"</string>
+    <string name="custom_launcher_entry_summary">"Paquetes de iconos, desenfoque, gestos y tamaño"</string>
+    <string name="custom_lockscreen_entry_title">"Personalización CustomOS"</string>
+    <string name="custom_lockscreen_entry_summary">"Glance, cápsulas, huella, clima y bordes AOD"</string>
 </resources>

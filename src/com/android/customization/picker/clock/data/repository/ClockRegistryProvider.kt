@@ -75,8 +75,8 @@ class ClockRegistryProvider(
                 "com.android.systemui.clocks.metro",
                 "com.android.systemui.clocks.numoverlap",
                 "com.android.systemui.clocks.weather",
-                // DriftVaneOS lock screen clocks
-                "org.driftvane.clocks",
+                // CustomOS lock screen clocks
+                "org.custom.clocks",
             ),
             PluginEnabler.AlwaysEnabled(),
             Executors.newSingleThreadExecutor(),

@@ -25,6 +25,9 @@
         <item>INDIGO</item>
         <item>VIOLET</item>
         <item>TEAL</item>
+        <item>CYAN</item>
+        <item>CORAL</item>
+        <item>AMBER</item>
     </string-array>
     <array name="clock_color_names">
         <item>@string/clock_color_gray</item>
@@ -36,6 +39,9 @@
         <item>@string/clock_color_indigo</item>
         <item>@string/clock_color_violet</item>
         <item>@string/clock_color_teal</item>
+        <item>@string/clock_color_cyan</item>
+        <item>@string/clock_color_coral</item>
+        <item>@string/clock_color_amber</item>
     </array>
     <array name="clock_colors">
         <item>#B9B9B9</item>
@@ -47,6 +53,9 @@
         <item>#B9AAFF</item>
         <item>#F6A2FF</item>
         <item>#40D9CF</item>
+        <item>#00E5FF</item>
+        <item>#FF6F91</item>
+        <item>#FFB300</item>
     </array>
     <array name="clock_color_tone_min">
         <item>0</item>
@@ -58,6 +67,9 @@
         <item>10</item>
         <item>20</item>
         <item>20</item>
+        <item>20</item>
+        <item>20</item>
+        <item>30</item>
     </array>
     <array name="clock_color_tone_max">
         <item>100</item>
@@ -69,5 +81,8 @@
         <item>95</item>
         <item>97</item>
         <item>99</item>
+        <item>99</item>
+        <item>96</item>
+        <item>96</item>
     </array>
 </resources>
