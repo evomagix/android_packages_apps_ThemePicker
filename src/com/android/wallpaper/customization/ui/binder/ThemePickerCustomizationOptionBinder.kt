@@ -221,6 +221,8 @@ constructor(private val defaultCustomizationOptionsBinder: DefaultCustomizationO
             lockScreenCustomizationOptionEntries
                 .first { it.first == ThemePickerLockCustomizationOption.CUSTOM_LOCKSCREEN }
                 .second
+        val optionCustomLockscreenIcon: ImageView? =
+            optionCustomLockscreen.findViewById(R.id.option_entry_icon)
         optionCustomLockscreen.setOnClickListener {
             val intent = Intent("org.custom.settings.CUSTOM_ENHANCEMENTS").apply {
                 setPackage("com.android.settings")
@@ -244,6 +246,7 @@ constructor(private val defaultCustomizationOptionsBinder: DefaultCustomizationO
             homeScreenCustomizationOptionEntries
                 .first { it.first == ThemePickerHomeCustomizationOption.MONET_ENGINE }
                 .second
+        val optionMonetIcon: ImageView? = optionMonet.findViewById(R.id.option_entry_icon)
         optionMonet.setOnClickListener {
             val intent = Intent("org.custom.settings.MONET_SETTINGS").apply {
                 setPackage("com.android.settings")
@@ -259,6 +262,7 @@ constructor(private val defaultCustomizationOptionsBinder: DefaultCustomizationO
             homeScreenCustomizationOptionEntries
                 .first { it.first == ThemePickerHomeCustomizationOption.FONT }
                 .second
+        val optionFontIcon: ImageView? = optionFont.findViewById(R.id.option_entry_icon)
         optionFont.setOnClickListener {
             val intent = Intent().setClassName(
                 "org.lineageos.lineageparts",
@@ -277,6 +281,7 @@ constructor(private val defaultCustomizationOptionsBinder: DefaultCustomizationO
             homeScreenCustomizationOptionEntries
                 .first { it.first == ThemePickerHomeCustomizationOption.LAUNCHER_SETTINGS }
                 .second
+        val optionLauncherIcon: ImageView? = optionLauncher.findViewById(R.id.option_entry_icon)
         optionLauncher.setOnClickListener {
             val intent = Intent().setClassName(
                 "com.android.launcher3",
@@ -365,6 +370,10 @@ constructor(private val defaultCustomizationOptionsBinder: DefaultCustomizationO
         ColorUpdateBinder.bind(
             setColor = { color ->
                 optionClockIcon.setColorFilter(color)
+                optionCustomLockscreenIcon?.setColorFilter(color)
+                optionMonetIcon?.setColorFilter(color)
+                optionFontIcon?.setColorFilter(color)
+                optionLauncherIcon?.setColorFilter(color)
                 if (isKeyguardQuickAffordanceEnabled) {
                     optionShortcutIcon1?.setColorFilter(color)
                     optionShortcutIcon2?.setColorFilter(color)

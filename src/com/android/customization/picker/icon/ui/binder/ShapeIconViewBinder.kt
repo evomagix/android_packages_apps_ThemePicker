@@ -155,11 +155,20 @@ object ShapeIconViewBinder {
     }
 
     fun loadAppIcon(context: Context, packageName: String): Drawable? {
-        return try {
-            context.packageManager.getApplicationIcon(packageName)
-        } catch (e: NameNotFoundException) {
-            Log.d(TAG, "Couldn't find resource $packageName for app icon preview")
-            null
+        val candidates = listOf(
+            packageName,
+            "org.lineageos.aperture",
+            "com.google.android.GoogleCamera",
+            "com.android.settings",
+        ).distinct()
+        for (pkg in candidates) {
+            try {
+                return context.packageManager.getApplicationIcon(pkg)
+            } catch (_: NameNotFoundException) {
+                // Try next fallback candidate
+            }
         }
+        Log.d(TAG, "Couldn't find resource $packageName (or fallbacks) for app icon preview")
+        return null
     }
 }

@@ -43,5 +43,5 @@
     </array>
 
     <!-- Package name of the Camera app to be used when previewing icon shape and theme -->
-    <string name="camera_package" translatable="false">com.android.camera2</string>
+    <string name="camera_package" translatable="false">org.lineageos.aperture</string>
 </resources>
