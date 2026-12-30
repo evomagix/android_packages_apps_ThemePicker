@@ -225,7 +225,7 @@ constructor(private val defaultCustomizationOptionsBinder: DefaultCustomizationO
             optionCustomLockscreen.findViewById(R.id.option_entry_icon)
         optionCustomLockscreen.setOnClickListener {
             val intent = Intent("org.custom.settings.CUSTOM_ENHANCEMENTS").apply {
-                setPackage("com.android.settings")
+                setPackage("com.customos.settings")
             }
             try {
                 view.context.startActivity(intent)
@@ -249,7 +249,7 @@ constructor(private val defaultCustomizationOptionsBinder: DefaultCustomizationO
         val optionMonetIcon: ImageView? = optionMonet.findViewById(R.id.option_entry_icon)
         optionMonet.setOnClickListener {
             val intent = Intent("org.custom.settings.MONET_SETTINGS").apply {
-                setPackage("com.android.settings")
+                setPackage("com.customos.settings")
             }
             try {
                 view.context.startActivity(intent)
